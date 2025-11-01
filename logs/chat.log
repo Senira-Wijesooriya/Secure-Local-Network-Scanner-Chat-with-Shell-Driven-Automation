@@ -1,0 +1,49 @@
+2025-10-30 09:31:16,348 [INFO] (MainThread) --- Server started on 127.0.0.1:9999 ---
+2025-10-30 09:31:16,348 [INFO] (MainThread) Waiting for connections...
+2025-10-30 09:34:57,345 [ERROR] (MainThread) Server error: [Errno 98] Address already in use
+2025-10-30 09:35:53,394 [INFO] (MainThread) --- Server started on 127.0.0.1:9999 ---
+2025-10-30 09:35:53,394 [INFO] (MainThread) Waiting for connections...
+2025-10-30 09:36:50,621 [INFO] (MainThread) New connection from 127.0.0.1:35706
+2025-10-30 09:36:50,623 [INFO] (Client-127.0.0.1:35706) centos has joined the chat.
+2025-10-30 09:37:01,296 [INFO] (Client-127.0.0.1:35706) Received from centos: dilina gay ?
+2025-10-30 09:37:14,941 [INFO] (MainThread) New connection from 127.0.0.1:35708
+2025-10-30 09:37:14,942 [INFO] (Client-127.0.0.1:35708) senira has joined the chat.
+2025-10-30 09:37:21,549 [INFO] (Client-127.0.0.1:35708) Received from senira: i guess so
+2025-10-31 02:55:55,977 [INFO] (MainThread) --- Server started on 127.0.0.1:9999 ---
+2025-10-31 02:55:55,977 [INFO] (MainThread) Waiting for connections...
+2025-10-31 02:56:36,114 [INFO] (MainThread) New connection from 127.0.0.1:59256
+2025-10-31 02:56:36,115 [INFO] (Client-127.0.0.1:59256) dilina  has joined the chat.
+2025-10-31 02:56:44,290 [INFO] (Client-127.0.0.1:59256) Received from dilina : hi
+2025-10-31 02:57:35,892 [INFO] (MainThread) New connection from 127.0.0.1:53580
+2025-10-31 02:57:35,893 [INFO] (Client-127.0.0.1:53580) aritha has joined the chat.
+2025-10-31 02:57:42,067 [INFO] (Client-127.0.0.1:53580) Received from aritha: tired
+2025-10-31 02:59:10,261 [INFO] (Client-127.0.0.1:53580) Received from aritha: hahaha
+2025-10-31 02:59:16,356 [INFO] (Client-127.0.0.1:59256) Received from dilina : tire
+2025-10-31 02:59:24,733 [INFO] (Client-127.0.0.1:53580) Received from aritha: error
+2025-10-31 03:02:49,808 [INFO] (Client-127.0.0.1:59256) Received from dilina : aritha are u there ?
+2025-10-31 03:02:58,288 [INFO] (Client-127.0.0.1:53580) Received from aritha: dilina missing ?>
+2025-10-31 03:09:27,739 [INFO] (MainThread) New connection from 127.0.0.1:54336
+2025-10-31 03:09:27,739 [ERROR] (Client-127.0.0.1:54336) Failed to decrypt username. Dropping client.
+2025-10-31 03:10:22,304 [INFO] (Client-127.0.0.1:59256) Received from dilina : badaginiy
+2025-11-01 15:19:39,542 [INFO] (MainThread) --- Server started on 127.0.0.1:9999 ---
+2025-11-01 15:19:39,542 [INFO] (MainThread) Waiting for connections...
+2025-11-01 15:20:49,313 [INFO] (MainThread) New connection from 127.0.0.1:37720
+2025-11-01 15:20:49,315 [INFO] (Client-127.0.0.1:37720) Aritha has joined the chat.
+2025-11-01 15:20:54,865 [INFO] (Client-127.0.0.1:37720) Received from Aritha: dilina Gay ?
+2025-11-01 15:21:22,628 [INFO] (MainThread) New connection from 127.0.0.1:36866
+2025-11-01 15:21:22,628 [INFO] (Client-127.0.0.1:36866) Dilina has joined the chat.
+2025-11-01 15:21:28,772 [INFO] (Client-127.0.0.1:36866) Received from Dilina: aritha Nidi ?
+2025-11-01 15:21:59,228 [INFO] (MainThread) New connection from 127.0.0.1:54798
+2025-11-01 15:21:59,229 [ERROR] (Client-127.0.0.1:54798) Failed to decrypt username. Dropping client.
+2025-11-01 15:23:21,707 [INFO] (MainThread) New connection from 127.0.0.1:55196
+2025-11-01 15:23:21,707 [ERROR] (Client-127.0.0.1:55196) Failed to decrypt username. Dropping client.
+2025-11-01 15:24:36,690 [INFO] (Client-127.0.0.1:36866) Received from Dilina: badaginiy
+2025-11-01 15:24:41,050 [INFO] (Client-127.0.0.1:37720) Received from Aritha: beeee
+2025-11-01 15:54:11,302 [INFO] (MainThread) --- Server started on 127.0.0.1:9999 ---
+2025-11-01 15:54:11,303 [INFO] (MainThread) Waiting for connections...
+2025-11-01 15:54:46,498 [INFO] (MainThread) New connection from 127.0.0.1:44610
+2025-11-01 15:54:46,500 [INFO] (Client-127.0.0.1:44610) aritha has joined the chat.
+2025-11-01 15:54:49,817 [INFO] (Client-127.0.0.1:44610) Received from aritha: dilina gay
+2025-11-01 15:55:16,610 [INFO] (MainThread) New connection from 127.0.0.1:40708
+2025-11-01 15:55:16,611 [INFO] (Client-127.0.0.1:40708) dilima has joined the chat.
+2025-11-01 15:55:19,386 [INFO] (Client-127.0.0.1:40708) Received from dilima: aritja
